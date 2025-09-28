@@ -1,70 +1,48 @@
-body {
-    background-image: url(../Downloads/38ff17a7c56a93b7d1a421b5927274ee.jpg);
-    justify-content: center;
-}
-.survey {
-    width: auto;
-    height: auto;
-}
 
-form {
-    width: 600px;
-    height: 1000px;
-    padding-left: 30px;
-    padding-top: 30px;
-    font-size: large;
-    justify-content: center;
-    align-items: center;
-    background-color: rgba(255, 255, 255, 0.11);
-    border: 4px solid black;
-    border-radius: 30px;
-    margin-left: 430px;
-    
+body {
+  justify-content:center;
+  display:flex;
+  align-items:center;
+
 }
-#title {
-    
-    margin-left: 630px;
-    font-style: italic;
-    text-decoration: underline ;
+.survey{
+  width:auto;
+  height:auto;
+  margin:20%;
+  justify-content:center;
+  align-items:center;
 }
-#description {
-    margin-left: 570px;
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: large;
+form{
+  
+  width:80%;
+  height:80%;
+  padding:20px;
+  font-size:large;
+  justify-content:center;
+  align-items:center;
+  background-color:rgba(225, 225, 225, 0.11);
+  border:4px solid black;
+  border-radius:30px;
+  
+}
+#title{
+  justify-content:center;
+  font-style:italic;
+  text-decoration:underline;
+}
+#description{
+  justify-content:center;
+  font-family:Arial, Helvetica, sans-serif;
+  font-size:large;
 }
 .form1{
-    width: 550px;
-    height: 30px;
-    font-size: large;
+  width:80%;
+  height:30px;
+  font-size:large;
 }
 .dropdown,
 .recommend,
 .prefer,
-.comments {
-font-size:x-large;
+.comments{
+  font-size:x-large;
 }
-#name-label,
-#number-label,
-#email-label {
-    font-size:x-large;
-}
-::placeholder {
-    font-size: large;
-}
-#dropdown option {
-font-size: medium;
-}
-#dropdown {
-    width: 560px;
-    height: 30px;
-}
-#comments {
-    width: 560px;
-}
-.submit {
-    width: 560px;
-    background-color: lightgreen;
-    height: 50px;
-}
-
-
